@@ -1,0 +1,155 @@
+.home-page {
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+
+/* ================= HERO ================= */
+
+.search-section {
+  background: #fff;
+  border-radius: 18px;
+  padding: 55px;
+  margin-top: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.search-title {
+  font-size: 46px;
+  font-weight: 700;
+  color: #222;
+}
+
+.search-title span {
+  color: #275df5;
+}
+
+.search-subtitle {
+  color: #666;
+  font-size: 18px;
+  margin-top: 15px;
+  margin-bottom: 35px;
+}
+
+.search-section .form-control {
+  height: 56px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.search-section .form-control:focus {
+  border-color: #275df5;
+  box-shadow: 0 0 0 0.2rem rgba(39, 93, 245, 0.15);
+}
+
+.search-btn {
+  width: 100%;
+  height: 56px;
+  border: none;
+  border-radius: 10px;
+  background: #275df5;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.search-btn:hover {
+  background: #1d4ed8;
+}
+
+/* ================= SECTION TITLE ================= */
+
+.section-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 30px;
+}
+
+/* ================= COMPANY ================= */
+
+.company-card {
+  background: white;
+  border-radius: 15px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .08);
+  transition: .3s;
+  cursor: pointer;
+}
+
+.company-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,.12);
+}
+
+.company-card i {
+  font-size: 45px;
+  color: #275df5;
+}
+
+.company-card h5 {
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+/* ================= LATEST JOBS ================= */
+
+.latest-job-card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.08);
+  transition: .3s;
+  height: 100%;
+}
+
+.latest-job-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,.12);
+}
+
+.latest-job-card h4 {
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.latest-job-card p {
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.latest-job-card i {
+  color: #275df5;
+  margin-right: 8px;
+}
+
+.latest-job-card .btn {
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+.search-section{
+padding:30px 20px;
+}
+
+.search-title{
+font-size:34px;
+text-align:center;
+}
+
+.search-subtitle{
+text-align:center;
+}
+
+.section-title{
+font-size:26px;
+text-align:center;
+}
+
+}

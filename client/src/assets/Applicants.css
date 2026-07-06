@@ -1,0 +1,93 @@
+.applicants-page{
+    min-height:100vh;
+    background:#f5f7fb;
+}
+
+.applicant-card{
+
+    background:white;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+
+}
+
+.applicant-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 18px 40px rgba(0,0,0,.12);
+
+}
+
+.applicant-card h4{
+
+    font-weight:700;
+
+    color:#1f2937;
+
+}
+
+.applicant-card p{
+
+    color:#475569;
+
+}
+
+.status-badge{
+
+    background:#dcfce7;
+
+    color:#16a34a;
+
+    padding:8px 16px;
+
+    border-radius:50px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    height:fit-content;
+
+}
+
+.applicants-page{
+    background:#f8fafc;
+    min-height:100vh;
+}
+
+.applicant-card{
+    background:#fff;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.applicant-card:hover{
+    transform:translateY(-5px);
+}
+
+.status-badge{
+    padding:8px 15px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.pending{
+    background:#fef3c7;
+    color:#b45309;
+}
+
+.accepted{
+    background:#dcfce7;
+    color:#15803d;
+}
+
+.rejected{
+    background:#fee2e2;
+    color:#dc2626;
+}

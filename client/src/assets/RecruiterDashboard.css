@@ -1,0 +1,198 @@
+.recruiter-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+/* ===========================
+   Header
+=========================== */
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.dashboard-header h1 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.dashboard-header p {
+  color: #6b7280;
+  font-size: 17px;
+}
+
+.create-job-btn {
+  background: linear-gradient(135deg, #275df5, #4f7df7);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-weight: 600;
+  border: none;
+  transition: .3s;
+}
+
+.create-job-btn:hover {
+  background: linear-gradient(135deg, #1d4ed8, #275df5);
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* ===========================
+   Stats Cards
+=========================== */
+
+.stats-box {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+  transition: .3s;
+}
+/* Dashboard Analytics */
+
+.stats-box {
+  position: relative;
+  overflow: hidden;
+}
+
+.stats-box i {
+  display: block;
+  font-size: 42px;
+  margin-bottom: 12px;
+  color: inherit;
+}
+
+.stats-box.orange h2,
+.stats-box.orange i {
+  color: #f97316;
+}
+
+.stats-box.blue i {
+  color: #0ea5e9;
+}
+
+.stats-box.green i {
+  color: #22c55e;
+}
+
+.stats-box::before {
+  content: "";
+  position: absolute;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  right: -25px;
+  top: -25px;
+  background: rgba(39,93,245,.08);
+}
+
+.stats-box.blue::before {
+  background: rgba(14,165,233,.08);
+}
+
+.stats-box.green::before {
+  background: rgba(34,197,94,.08);
+}
+
+.stats-box.orange::before {
+  background: rgba(249,115,22,.08);
+}
+
+.stats-box:hover {
+  transform: translateY(-6px);
+}
+
+.stats-box h2 {
+  font-size: 42px;
+  color: #275df5;
+  font-weight: 700;
+}
+
+.stats-box p {
+  color: #64748b;
+  margin: 0;
+  font-weight: 600;
+}
+
+.stats-box.blue h2 {
+  color: #0ea5e9;
+}
+
+.stats-box.green h2 {
+  color: #22c55e;
+}
+
+/* ===========================
+   Job Cards
+=========================== */
+
+.recruiter-job-card {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+  transition: .3s;
+  border: 1px solid #eef2f7;
+  height: 100%;
+}
+
+.recruiter-job-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 45px rgba(0,0,0,.12);
+}
+
+.recruiter-job-card h4 {
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 20px;
+}
+
+.recruiter-job-card p {
+  color: #475569;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+}
+
+.recruiter-job-card p i {
+  color: #275df5;
+  margin-right: 10px;
+  width: 20px;
+}
+
+.recruiter-job-card .btn {
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+.dashboard-header{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:20px;
+
+}
+
+.create-job-btn{
+
+width:100%;
+
+text-align:center;
+
+}
+
+}

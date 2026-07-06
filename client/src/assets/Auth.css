@@ -1,0 +1,138 @@
+/* ===========================
+   Auth Page
+=========================== */
+
+.auth-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef4ff, #f8f9fc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* ===========================
+   Card
+=========================== */
+
+.auth-card {
+  width: 100%;
+  max-width: 430px;
+  background: #fff;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.auth-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.12);
+}
+
+/* ===========================
+   Header
+=========================== */
+
+.auth-icon {
+  font-size: 70px;
+  color: #275df5;
+}
+
+.auth-card h2 {
+  font-weight: 700;
+  color: #1f2937;
+  margin-top: 10px;
+}
+
+.auth-card p {
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+/* ===========================
+   Labels
+=========================== */
+
+.auth-card label {
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 8px;
+  display: block;
+}
+
+/* ===========================
+   Inputs
+=========================== */
+
+.auth-card .form-control {
+  height: 50px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 15px;
+}
+
+.auth-card .form-control:focus {
+  border-color: #275df5;
+  box-shadow: 0 0 0 0.2rem rgba(39, 93, 245, 0.15);
+}
+
+/* ===========================
+   Password Button
+=========================== */
+
+.input-group .btn {
+  border-radius: 0 10px 10px 0;
+  border-color: #d1d5db;
+}
+
+/* ===========================
+   Login/Register Button
+=========================== */
+
+.auth-btn {
+  background: linear-gradient(135deg, #275df5, #4f7df7);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  height: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.auth-btn:hover {
+  background: linear-gradient(135deg, #1d4ed8, #275df5);
+  transform: translateY(-2px);
+  color: white;
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+.auth-card a {
+  color: #275df5;
+}
+
+.auth-card a:hover {
+  text-decoration: underline;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width: 576px) {
+  .auth-card {
+    padding: 30px 22px;
+  }
+
+  .auth-icon {
+    font-size: 60px;
+  }
+
+  .auth-card h2 {
+    font-size: 26px;
+  }
+}

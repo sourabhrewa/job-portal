@@ -1,0 +1,11 @@
+{
+  "rewrites": [
+    { "source": "/server/(.*)", "destination": "/server/server.js" },
+    { "source": "/(.*)", "destination": "/server/server.js" }
+  ],
+  "functions": {
+    "server/server.js": {
+      "includeFiles": "server/dist/**"
+    }
+  }
+}

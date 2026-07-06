@@ -1,0 +1,157 @@
+.jobs-page{
+    background:#f5f7fb;
+    min-height:100vh;
+}
+
+.jobs-heading{
+    font-size:42px;
+    font-weight:700;
+    color:#1e293b;
+}
+
+.jobs-subheading{
+    color:#64748b;
+    font-size:18px;
+}
+
+.job-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    height:100%;
+
+    transition:.3s;
+
+    border:1px solid #e5e7eb;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+
+}
+
+.job-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 18px 45px rgba(0,0,0,.12);
+
+}
+
+.company-icon{
+
+width:60px;
+
+height:60px;
+
+background:#e8f0ff;
+
+border-radius:15px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+margin-bottom:20px;
+
+}
+
+.company-icon i{
+
+font-size:30px;
+
+color:#275df5;
+
+}
+
+.job-card h4{
+
+font-weight:700;
+
+color:#1f2937;
+
+margin-bottom:8px;
+
+}
+
+.company{
+
+font-size:17px;
+
+color:#2563eb;
+
+font-weight:600;
+
+margin-bottom:20px;
+
+}
+
+.job-info{
+
+display:flex;
+
+justify-content:space-between;
+
+margin-bottom:20px;
+
+color:#6b7280;
+
+font-size:15px;
+
+}
+
+.job-info span{
+
+display:flex;
+
+align-items:center;
+
+gap:6px;
+
+}
+
+.badge-box{
+
+margin-top:10px;
+
+}
+
+.job-type{
+
+background:#dbeafe;
+
+color:#2563eb;
+
+padding:8px 18px;
+
+border-radius:50px;
+
+font-weight:600;
+
+}
+
+.details-btn{
+
+background:#275df5;
+
+color:white;
+
+border-radius:10px;
+
+padding:10px;
+
+font-weight:600;
+
+}
+
+.details-btn:hover{
+
+background:#1d4ed8;
+
+color:white;
+
+}

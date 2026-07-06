@@ -1,0 +1,63 @@
+.create-job-page{
+    background:#f5f7fb;
+    min-height:100vh;
+}
+
+.create-job-card{
+    max-width:900px;
+    margin:auto;
+    background:#fff;
+    padding:40px;
+    border-radius:18px;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+.create-job-card h2{
+    font-weight:700;
+    color:#1f2937;
+}
+
+.create-job-card p{
+    color:#64748b;
+}
+
+.create-job-card label{
+    font-weight:600;
+    margin-bottom:8px;
+    color:#374151;
+}
+
+.create-job-card .form-control,
+.create-job-card .form-select{
+    height:52px;
+    border-radius:12px;
+    border:1px solid #dbe2ea;
+}
+
+.create-job-card textarea.form-control{
+    height:auto;
+    resize:none;
+}
+
+.create-job-card .form-control:focus,
+.create-job-card .form-select:focus{
+    border-color:#275df5;
+    box-shadow:0 0 0 .2rem rgba(39,93,245,.15);
+}
+
+.create-job-btn{
+    background:linear-gradient(135deg,#275df5,#4f7df7);
+    color:#fff;
+    border:none;
+    padding:14px;
+    border-radius:12px;
+    font-size:17px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.create-job-btn:hover{
+    background:linear-gradient(135deg,#1d4ed8,#275df5);
+    color:#fff;
+    transform:translateY(-2px);
+}
